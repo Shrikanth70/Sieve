@@ -1,0 +1,54 @@
+# Android / IntelliJ
+.gradle/
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build Outputs
+build/
+app/build/
+*/build/
+
+# Kotlin
+*.class
+out/
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+secrets.properties
+apikey.properties
+
+# Gemini Keys
+*gemini*
+*api_key*
+*apikey*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.cache
+
+# Development Reference Files (Not for public repo)
+code/
+screenshots/
+instructions.md
+Architecture.md
+generate_icons.py
+generate_launcher_icons.py
+download_resources.py
+design_system.md
+design_system.json
